@@ -1,0 +1,15 @@
+C:\Users\Noah\source\repos\WeckerUhr\WeckerUhr\obj\Debug\net10.0\WeckerUhr.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Noah\source\repos\WeckerUhr\WeckerUhr\obj\Debug\net10.0\WeckerUhr.AssemblyInfoInputs.cache
+C:\Users\Noah\source\repos\WeckerUhr\WeckerUhr\obj\Debug\net10.0\WeckerUhr.AssemblyInfo.cs
+C:\Users\Noah\source\repos\WeckerUhr\WeckerUhr\obj\Debug\net10.0\WeckerUhr.csproj.CoreCompileInputs.cache
+C:\Users\Noah\source\repos\WeckerUhr\WeckerUhr\bin\Debug\net10.0\WeckerUhr.exe
+C:\Users\Noah\source\repos\WeckerUhr\WeckerUhr\bin\Debug\net10.0\WeckerUhr.deps.json
+C:\Users\Noah\source\repos\WeckerUhr\WeckerUhr\bin\Debug\net10.0\WeckerUhr.runtimeconfig.json
+C:\Users\Noah\source\repos\WeckerUhr\WeckerUhr\bin\Debug\net10.0\WeckerUhr.dll
+C:\Users\Noah\source\repos\WeckerUhr\WeckerUhr\bin\Debug\net10.0\WeckerUhr.pdb
+C:\Users\Noah\source\repos\WeckerUhr\WeckerUhr\obj\Debug\net10.0\WeckerUhr.dll
+C:\Users\Noah\source\repos\WeckerUhr\WeckerUhr\obj\Debug\net10.0\refint\WeckerUhr.dll
+C:\Users\Noah\source\repos\WeckerUhr\WeckerUhr\obj\Debug\net10.0\WeckerUhr.pdb
+C:\Users\Noah\source\repos\WeckerUhr\WeckerUhr\obj\Debug\net10.0\WeckerUhr.genruntimeconfig.cache
+C:\Users\Noah\source\repos\WeckerUhr\WeckerUhr\obj\Debug\net10.0\ref\WeckerUhr.dll
+C:\Users\Noah\source\repos\WeckerUhr\WeckerUhr\obj\Debug\net10.0\WeckerUhr.csproj.Up2Date
