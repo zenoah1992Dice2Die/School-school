@@ -1,0 +1,15 @@
+C:\Users\Noah\source\repos\Fahrrad\Fahrrad\obj\Debug\net10.0\Fahrrad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Noah\source\repos\Fahrrad\Fahrrad\obj\Debug\net10.0\Fahrrad.AssemblyInfoInputs.cache
+C:\Users\Noah\source\repos\Fahrrad\Fahrrad\obj\Debug\net10.0\Fahrrad.AssemblyInfo.cs
+C:\Users\Noah\source\repos\Fahrrad\Fahrrad\obj\Debug\net10.0\Fahrrad.csproj.CoreCompileInputs.cache
+C:\Users\Noah\source\repos\Fahrrad\Fahrrad\bin\Debug\net10.0\Fahrrad.exe
+C:\Users\Noah\source\repos\Fahrrad\Fahrrad\bin\Debug\net10.0\Fahrrad.deps.json
+C:\Users\Noah\source\repos\Fahrrad\Fahrrad\bin\Debug\net10.0\Fahrrad.runtimeconfig.json
+C:\Users\Noah\source\repos\Fahrrad\Fahrrad\bin\Debug\net10.0\Fahrrad.dll
+C:\Users\Noah\source\repos\Fahrrad\Fahrrad\bin\Debug\net10.0\Fahrrad.pdb
+C:\Users\Noah\source\repos\Fahrrad\Fahrrad\obj\Debug\net10.0\Fahrrad.dll
+C:\Users\Noah\source\repos\Fahrrad\Fahrrad\obj\Debug\net10.0\refint\Fahrrad.dll
+C:\Users\Noah\source\repos\Fahrrad\Fahrrad\obj\Debug\net10.0\Fahrrad.pdb
+C:\Users\Noah\source\repos\Fahrrad\Fahrrad\obj\Debug\net10.0\Fahrrad.genruntimeconfig.cache
+C:\Users\Noah\source\repos\Fahrrad\Fahrrad\obj\Debug\net10.0\ref\Fahrrad.dll
+C:\Users\Noah\source\repos\Fahrrad\Fahrrad\obj\Debug\net10.0\Fahrrad.csproj.Up2Date
