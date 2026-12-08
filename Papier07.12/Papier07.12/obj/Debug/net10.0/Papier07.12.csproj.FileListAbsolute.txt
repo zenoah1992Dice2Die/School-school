@@ -1,0 +1,15 @@
+C:\Users\Noah\source\repos\Papier07.12\Papier07.12\bin\Debug\net10.0\Papier07.12.exe
+C:\Users\Noah\source\repos\Papier07.12\Papier07.12\bin\Debug\net10.0\Papier07.12.deps.json
+C:\Users\Noah\source\repos\Papier07.12\Papier07.12\bin\Debug\net10.0\Papier07.12.runtimeconfig.json
+C:\Users\Noah\source\repos\Papier07.12\Papier07.12\bin\Debug\net10.0\Papier07.12.dll
+C:\Users\Noah\source\repos\Papier07.12\Papier07.12\bin\Debug\net10.0\Papier07.12.pdb
+C:\Users\Noah\source\repos\Papier07.12\Papier07.12\obj\Debug\net10.0\Papier07.12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Noah\source\repos\Papier07.12\Papier07.12\obj\Debug\net10.0\Papier07.12.AssemblyInfoInputs.cache
+C:\Users\Noah\source\repos\Papier07.12\Papier07.12\obj\Debug\net10.0\Papier07.12.AssemblyInfo.cs
+C:\Users\Noah\source\repos\Papier07.12\Papier07.12\obj\Debug\net10.0\Papier07.12.csproj.CoreCompileInputs.cache
+C:\Users\Noah\source\repos\Papier07.12\Papier07.12\obj\Debug\net10.0\Papier07.12.dll
+C:\Users\Noah\source\repos\Papier07.12\Papier07.12\obj\Debug\net10.0\refint\Papier07.12.dll
+C:\Users\Noah\source\repos\Papier07.12\Papier07.12\obj\Debug\net10.0\Papier07.12.pdb
+C:\Users\Noah\source\repos\Papier07.12\Papier07.12\obj\Debug\net10.0\Papier07.12.genruntimeconfig.cache
+C:\Users\Noah\source\repos\Papier07.12\Papier07.12\obj\Debug\net10.0\ref\Papier07.12.dll
+C:\Users\Noah\source\repos\Papier07.12\Papier07.12\obj\Debug\net10.0\Papier07.FD9F456F.Up2Date
