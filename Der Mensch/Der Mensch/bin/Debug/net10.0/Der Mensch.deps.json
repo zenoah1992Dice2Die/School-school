@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Der Mensch/1.0.0": {
+        "runtime": {
+          "Der Mensch.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Der Mensch/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
